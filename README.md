@@ -59,8 +59,6 @@ All settings are in `.env`:
 | `PRINT_DESIGNER_BRANCH` | Print Designer branch or tag. |
 | `POS_AWESOME_V15_BRANCH` | POS Awesome branch or tag. |
 | `BUILDER_BRANCH` | Builder branch or tag. |
-| `IMAGE_NAME` | Name of the image on GHCR. |
-| `IMAGE_TAG` | Tag given to each new build, for example `latest` or `v15`. |
 | `WATER_PROD_APP_BRANCH` | Water Production branch or tag. |
 | `MOVING_BALANCE_APP_BRANCH` | Moving Balance branch or tag. |
 | `LENDING_BRANCH` | Lending branch or tag. |

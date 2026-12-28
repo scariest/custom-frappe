@@ -20,6 +20,9 @@ jobs:
       - name: Check out this repository
         uses: actions/checkout@v4
 
+      - name: Check the app Catalogue
+        run: python3 -m unittest discover -s tests
+
       - name: Load build settings from .env
         run: grep -Ev '^\s*(#|$)' .env >> "$GITHUB_ENV"
 
