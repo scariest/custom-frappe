@@ -5,4 +5,12 @@
   { "url": "https://github.com/frappe/print_designer", "branch": "${PRINT_DESIGNER_BRANCH}" },
   { "url": "https://github.com/defendicon/POS-Awesome-V15", "branch": "${POS_AWESOME_V15_BRANCH}" },
   { "url": "https://github.com/frappe/builder", "branch": "${BUILDER_BRANCH}" }
+  { "url": "https://github.com/frappe/builder", "branch": "${BUILDER_BRANCH}" },
+  { "url": "https://github.com/lajidey-foss/water_prod_app", "branch": "${WATER_PROD_APP_BRANCH}" },
+  { "url": "https://github.com/ardentpros/moving_balance_app", "branch": "${MOVING_BALANCE_APP_BRANCH}" },
+  { "url": "https://github.com/frappe/lending", "branch": "${LENDING_BRANCH}" },
+  { "url": "https://github.com/frappe/telephony", "branch": "${TELEPHONY_BRANCH}" },
+  { "url": "https://github.com/frappe/helpdesk", "branch": "${HELPDESK_BRANCH}" },
+  { "url": "https://github.com/lajidey-foss/optima_sme", "branch": "${OPTIMA_SME_BRANCH}" },
+  { "url": "https://github.com/lajidey-foss/EPCIC", "branch": "${EPCIC_BRANCH}" }
 ]
