@@ -14,6 +14,13 @@ The build uses the official [`frappe_docker`](https://github.com/frappe/frappe_d
 | Print Designer | [frappe/print_designer](https://github.com/frappe/print_designer) |
 | POS Awesome (v15) | [defendicon/POS-Awesome-V15](https://github.com/defendicon/POS-Awesome-V15) |
 | Builder | [frappe/builder](https://github.com/frappe/builder) |
+| Water Production | [lajidey-foss/water_prod_app](https://github.com/lajidey-foss/water_prod_app) |
+| Moving Balance | [ardentpros/moving_balance_app](https://github.com/ardentpros/moving_balance_app) |
+| Lending | [frappe/lending](https://github.com/frappe/lending) |
+| Telephony (needed by Helpdesk) | [frappe/telephony](https://github.com/frappe/telephony) |
+| Helpdesk | [frappe/helpdesk](https://github.com/frappe/helpdesk) |
+| Optima SME | [lajidey-foss/optima_sme](https://github.com/lajidey-foss/optima_sme) |
+| EPCIC | [lajidey-foss/EPCIC](https://github.com/lajidey-foss/EPCIC) |
 
 The branch or tag used for each app is set in [`.env`](.env).
 
@@ -52,6 +59,15 @@ All settings are in `.env`:
 | `PRINT_DESIGNER_BRANCH` | Print Designer branch or tag. |
 | `POS_AWESOME_V15_BRANCH` | POS Awesome branch or tag. |
 | `BUILDER_BRANCH` | Builder branch or tag. |
+| `IMAGE_NAME` | Name of the image on GHCR. |
+| `IMAGE_TAG` | Tag given to each new build, for example `latest` or `v15`. |
+| `WATER_PROD_APP_BRANCH` | Water Production branch or tag. |
+| `MOVING_BALANCE_APP_BRANCH` | Moving Balance branch or tag. |
+| `LENDING_BRANCH` | Lending branch or tag. |
+| `TELEPHONY_BRANCH` | Telephony branch or tag. |
+| `HELPDESK_BRANCH` | Helpdesk branch or tag. |
+| `OPTIMA_SME_BRANCH` | Optima SME branch or tag. |
+| `EPCIC_BRANCH` | EPCIC branch or tag. |
 | `IMAGE_NAME` | Name of the image on GHCR. |
 | `IMAGE_TAG` | Tag given to each new build, for example `latest` or `v15`. |
 
@@ -107,7 +123,7 @@ PULL_POLICY=always
 After creating a site, install the apps you need on it, for example:
 
 ```sh
-bench --site <site-name> install-app erpnext hrms insights print_designer posawesome builder
+bench --site <site-name> install-app erpnext hrms insights print_designer posawesome builder water_prod_app moving_balance lending telephony helpdesk optima_sme epcic
 ```
 
 Check each app's own documentation for its exact module name before installing.
